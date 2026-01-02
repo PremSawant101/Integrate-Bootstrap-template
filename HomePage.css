@@ -1,0 +1,134 @@
+ body {
+     font-family: 'Poppins', sans-serif;
+ }
+
+ nav {
+     background: white;
+ }
+
+ nav h1 {
+     font-weight: 700;
+     letter-spacing: 2px;
+ }
+
+ .list-group-item {
+     cursor: pointer;
+     transition: all 0.3s ease;
+ }
+
+ .list-group-item:hover {
+     color: #000;
+     transform: translateY(-2px);
+ }
+
+ .input-group {
+     background: #fff;
+ }
+
+ .input-group-text {
+     background: black;
+     color: white;
+     cursor: pointer;
+ }
+
+ .nav-item {
+     background: #fff;
+     transition: all 0.3s ease;
+ }
+
+ .nav-item:hover {
+     background: black;
+ }
+
+ .nav-item:hover .nav-link {
+     color: white !important;
+ }
+
+ .hero {
+     margin-top: 30px;
+ }
+
+ .hero-text h1 {
+     font-weight: 700;
+     line-height: 1.2;
+ }
+
+ .hero-text p {
+     color: #555;
+ }
+
+ .btn-group button:first-child {
+     transition: all 0.3s ease;
+ }
+
+ .btn-group button:first-child:hover {
+     background: #222;
+     transform: scale(1.05);
+ }
+
+ .btn-group button:last-child {
+     transition: all 0.3s ease;
+ }
+
+ .btn-group button:last-child:hover {
+     transform: rotate(45deg);
+ }
+
+ .hero-image {
+     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+ }
+
+ .reviews h2 {
+     font-weight: 700;
+ }
+
+ .review-image {
+     width: 300px;
+     background-image: url('https://i.pinimg.com/1200x/38/f1/66/38f166306a0e26518dc24f92bcbe96b4.jpg');
+     background-position: center;
+     background-size: cover;
+     background-repeat: no-repeat;
+ }
+
+ /* .review-image img {
+     width: 400px;
+     border-radius: 20px;
+     object-fit: contain;
+ } */
+
+ .outfit-show {
+     margin-top: 60px;
+     gap: 20px;
+ }
+
+ .outfit-image {
+     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+     transition: all 0.4s ease;
+ }
+
+ .outfit-image img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+ }
+
+ .outfit-image:hover {
+     transform: translateY(-10px);
+ }
+
+ .outfit-image.text-center {
+     background: white;
+ }
+
+ .outfit-image.text-center h1 {
+     font-weight: 600;
+ }
+
+ .outfit-image.text-center button {
+     transition: all 0.3s ease;
+ }
+
+ .outfit-image.text-center button:hover {
+     background: #222;
+     transform: scale(1.05);
+ }
